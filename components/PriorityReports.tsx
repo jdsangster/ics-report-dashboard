@@ -46,6 +46,11 @@ const PRIORITY_ITEMS: PriorityItem[] = [
     reportName: "Campaign Performance",
   },
   {
+    question: "What are the best two-hour response windows for each campaign?",
+    slug: "best-response-times",
+    reportName: "Best Response Times",
+  },
+  {
     question: "Which CDRs are assigned to each event, and how does each one convert?",
     slug: "events-performance",
     reportName: "Events Performance",
