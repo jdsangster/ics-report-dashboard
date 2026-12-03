@@ -195,4 +195,4 @@ NOT STARTED YET (leave these out of "records" until I move them to the ROSTER):
   across all meetings, leaving out the CDRs excused by schedule, best and lowest highlighted, plus the % of each of the last six meetings.
 - **CDR Attendance:** every CDR with their status in the latest meeting (Present / Left early or late
   / Absent / Excused), minutes, and their overall attendance. Defaults to the ones who missed the latest meeting.
-- The "For María Antonia" section on the landing page links here as question 5.
+- The "For Mairenis" section on the landing page links here as question 5.

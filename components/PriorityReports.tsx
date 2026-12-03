@@ -15,15 +15,7 @@ interface PriorityItem {
   note?: string;
 }
 
-const MAIRENIS_ITEMS: PriorityItem[] = [
-  {
-    question: "How is each campaign converting, and which CDRs convert best in each one?",
-    slug: "campaign-performance",
-    reportName: "Campaign Performance",
-  },
-];
-
-const MARIA_ANTONIA_ITEMS: PriorityItem[] = [
+const PRIORITY_ITEMS: PriorityItem[] = [
   { question: "Which team lead has the most missed dispositions?" },
   {
     question: "Which team lead has the most and the fewest complaints?",
@@ -48,15 +40,15 @@ const MARIA_ANTONIA_ITEMS: PriorityItem[] = [
     slug: "cdr-attendance",
     reportName: "CDR Attendance",
   },
+  {
+    question: "How is each campaign converting, and which CDRs convert best in each one?",
+    slug: "campaign-performance",
+    reportName: "Campaign Performance",
+  },
 ];
 
 export default function PriorityReports() {
-  return (
-    <>
-      <PrioritySection title="For Mairenis" subtitle="Coordinator · the reports to follow" items={MAIRENIS_ITEMS} />
-      <PrioritySection title="For María Antonia" subtitle="The five questions to check every day" items={MARIA_ANTONIA_ITEMS} />
-    </>
-  );
+  return <PrioritySection title="For Mairenis" subtitle="Coordinator · the questions to check every day" items={PRIORITY_ITEMS} />;
 }
 
 function PrioritySection({ title, subtitle, items }: { title: string; subtitle: string; items: PriorityItem[] }) {

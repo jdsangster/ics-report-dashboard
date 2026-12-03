@@ -59,7 +59,7 @@ An `app/api/reports/webhook/route.ts` endpoint (API-key protected) also exists a
 
 ```
 app/
-  page.tsx                          Reports Center landing page — pick a report type; "For María Antonia" priority section (components/PriorityReports.tsx) on top
+  page.tsx                          Reports Center landing page — pick a report type; "For Mairenis" priority section (components/PriorityReports.tsx) on top
   admin/page.tsx                    Password-gated report publishing page
   reports/
     ics/page.tsx                    ICS Performance dashboard (live)
