@@ -3,6 +3,7 @@ import { turnoverPeriodLabel } from "./turnoverMerge";
 import {
   CaseReviewPayload,
   AttendancePayload,
+  CampaignPerformancePayload,
   ConversionTrackerPayload,
   CSSPayload,
   ICSInconsistencyPayload,
@@ -27,7 +28,8 @@ export type ReportTypeSlug =
   | "conversion-tracker"
   | "cdr-turnover"
   | "cdr-scorecard"
-  | "cdr-attendance";
+  | "cdr-attendance"
+  | "campaign-performance";
 
 export const REPORT_TYPE_SLUGS: ReportTypeSlug[] = [
   "ics",
@@ -42,6 +44,7 @@ export const REPORT_TYPE_SLUGS: ReportTypeSlug[] = [
   "cdr-turnover",
   "cdr-scorecard",
   "cdr-attendance",
+  "campaign-performance",
 ];
 
 type AnyReportPayload =
@@ -56,7 +59,8 @@ type AnyReportPayload =
   | ConversionTrackerPayload
   | TurnoverPayload
   | ScorecardPayload
-  | AttendancePayload;
+  | AttendancePayload
+  | CampaignPerformancePayload;
 
 export function isValidReportPayload(body: unknown): body is ReportPayload {
   if (!body || typeof body !== "object") return false;
@@ -520,6 +524,58 @@ export function isValidAttendancePayload(body: unknown): body is AttendancePaylo
   });
 }
 
+const CAMPAIGN_SOURCES = ["Salesforce + BI", "Salesforce only", "BI only"];
+const CAMPAIGN_STATUSES = ["ok", "called_not_member", "member_no_calls", "campaign_not_in_bi", "bi_only"];
+const optNum = (v: unknown) => v === undefined || v === null || typeof v === "number";
+
+export function isValidCampaignPerformancePayload(body: unknown): body is CampaignPerformancePayload {
+  if (!body || typeof body !== "object") return false;
+  const b = body as Record<string, unknown>;
+  const m = b.metadata as Record<string, unknown> | undefined;
+  if (
+    !m ||
+    typeof m !== "object" ||
+    typeof m.cadence !== "string" ||
+    typeof m.periodLabel !== "string" ||
+    !Array.isArray(b.campaigns) ||
+    b.campaigns.length === 0 ||
+    !Array.isArray(b.cdrs) ||
+    (b.notes !== undefined && !(Array.isArray(b.notes) && b.notes.every((n) => typeof n === "string")))
+  ) {
+    return false;
+  }
+  const metrics = ["totalCalls", "uniqueCalls", "answered", "qualified", "ics", "convAnsweredPct"];
+  const campaignsOk = (b.campaigns as unknown[]).every((c) => {
+    const x = c as Record<string, unknown>;
+    return (
+      typeof x.campaign === "string" &&
+      CAMPAIGN_SOURCES.includes(x.source as string) &&
+      typeof x.language === "string" &&
+      typeof x.sfMembers === "number" &&
+      typeof x.cdrsWithCalls === "number" &&
+      typeof x.cdrsConverting === "number" &&
+      metrics.every((k) => optNum(x[k]))
+    );
+  });
+  const names = new Set((b.campaigns as Record<string, unknown>[]).map((c) => c.campaign));
+  const rowMetrics = [...metrics, "followUpLater", "answeredRatePct", "convQualifiedPct"];
+  return (
+    campaignsOk &&
+    (b.cdrs as unknown[]).every((r) => {
+      const x = r as Record<string, unknown>;
+      return (
+        typeof x.campaign === "string" &&
+        names.has(x.campaign) &&
+        typeof x.cdr === "string" &&
+        typeof x.team === "string" &&
+        typeof x.sfMember === "boolean" &&
+        CAMPAIGN_STATUSES.includes(x.status as string) &&
+        rowMetrics.every((k) => optNum(x[k]))
+      );
+    })
+  );
+}
+
 export function isValidReportPayloadFor(
   reportType: ReportTypeSlug,
   body: unknown
@@ -535,6 +591,7 @@ export function isValidReportPayloadFor(
   if (reportType === "cdr-turnover") return isValidTurnoverPayload(body);
   if (reportType === "cdr-scorecard") return isValidScorecardPayload(body);
   if (reportType === "cdr-attendance") return isValidAttendancePayload(body);
+  if (reportType === "campaign-performance") return isValidCampaignPerformancePayload(body);
   return isValidReportPayload(body);
 }
 

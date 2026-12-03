@@ -88,9 +88,7 @@ OUTPUT:
 ROSTER (active CDRs by team, with "days | shift in EST"):
 
 Team Valentina (The Booking Machines):
-  Alan Castellano | Mon - Wed + Fri - Sat | 12:00 PM - 8:30 PM
   Araceli Pinget | Monday - Thursday + | 12:00 PM - 8:30 PM
-  Camila Aput | Monday - Friday | 9:00 AM - 5:30 PM
   Dayana Jaramillo | Monday - Thursday + | 11:00 AM - 7:30 PM
   Diego Brandan | Tuesday - Saturday | 11:00 AM - 7:30 PM
   Florencia Barria | Wednesday - Sunday | 9:00 AM - 5:30 PM
@@ -135,27 +133,28 @@ Team Angelo (Titans):
   Juan Pablo Gutierrez | Monday - Thursday + | 9:00 AM - 5:30 PM
   Katharina Thiede | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Ludmila Catalan | Monday - Friday | 9:00 AM - 5:30 PM
-  Martina Nasif | Wednesday - Sunday | 9:00 AM - 5:30 PM
   Melissa Katemo | Friday - Tuesday | 7:00 AM - 3:30 PM
   Melissa Salas | Monday - Thursday + | 12:00 PM - 8:30 PM
   Motunrayo Bamgbose | Monday - Friday | 7:00 AM - 3:30 PM
-  Nicolas Soto | Monday - Friday | 9:00 AM - 5:30 PM
   Victoria Antunes Bueno | Friday - Tuesday | 12:00 PM - 8:30 PM
 
 Team Martin (Academia):
   Anabella Roldan | Monday - Friday | 11:00 AM - 7:30 PM
   Elbert Arcila | Monday - Thursday + | 11:00 AM - 7:30 PM
   Joana Garcia | Wednesday - Sunday | 11:00 AM - 7:30 PM
+  Joaquin Castillo | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Leonardo De Rezende | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Lucia Torralba | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Luhanna Vegh | Monday - Thursday + | 11:00 AM - 7:30 PM
   Magali Rocio | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Maria Clara Lima | Monday - Thursday + | 11:00 AM - 7:30 PM
   Richard Silva | Monday - Thursday + | 11:00 AM - 7:30 PM
+  Sebastian Balao | Wednesday - Sunday | 11:00 AM - 7:30 PM
+  Sebastian Estrello | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Suellen Grabowski | Monday - Thursday + | 12:00 PM - 8:30 PM
 
 NOT STARTED YET (leave these out of "records" until I move them to the ROSTER):
-  Sebastian Estrello, Sebastian Balao, Joaquin Castillo
+  (nobody right now)
 ```
 
 ---
@@ -177,19 +176,14 @@ NOT STARTED YET (leave these out of "records" until I move them to the ROSTER):
   },
   "records": [
     {
-      "cdr": "Alan Castellano",
-      "teamLead": "Valentina",
-      "minutes": 59
-    },
-    {
       "cdr": "Araceli Pinget",
       "teamLead": "Valentina",
       "minutes": 57
     },
     {
-      "cdr": "Camila Aput",
+      "cdr": "Dayana Jaramillo",
       "teamLead": "Valentina",
-      "minutes": 0
+      "minutes": 59
     }
   ]
 }

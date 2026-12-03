@@ -11,6 +11,7 @@ import { mockConversionTrackerReports } from "@/lib/conversionTrackerMockData";
 import { mockTurnoverReports } from "@/lib/turnoverMockData";
 import { mockScorecardReports } from "@/lib/scorecardMockData";
 import { mockAttendanceReports } from "@/lib/attendanceMockData";
+import { mockCampaignPerformanceReports } from "@/lib/campaignMockData";
 import { getSupabaseServerClient, REPORTS_TABLE } from "@/lib/supabaseClient";
 import {
   CaseReviewData,
@@ -21,6 +22,7 @@ import {
   ReportData,
   ScorecardData,
   AttendanceData,
+  CampaignPerformanceData,
   SFWeeklyData,
   TotalCallsData,
   TurnoverData,
@@ -43,6 +45,7 @@ function getMockReports(reportType: ReportTypeSlug) {
   if (reportType === "cdr-turnover") return mockTurnoverReports;
   if (reportType === "cdr-scorecard") return mockScorecardReports;
   if (reportType === "cdr-attendance") return mockAttendanceReports;
+  if (reportType === "campaign-performance") return mockCampaignPerformanceReports;
   return mockReports;
 }
 
@@ -119,6 +122,7 @@ export async function GET(req: NextRequest) {
     | TurnoverData
     | ScorecardData
     | AttendanceData
+    | CampaignPerformanceData
   )[] = (data ?? []).map((row) => ({
     id: row.id,
     createdAt: row.created_at,

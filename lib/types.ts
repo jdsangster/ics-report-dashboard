@@ -668,3 +668,78 @@ export interface AttendanceData extends AttendancePayload {
   id: string;
   createdAt?: string;
 }
+
+// ---------------------------------------------------------------------------
+// Campaign Performance — BI call metrics per campaign and CDR, crossed with the
+// campaign's members in Salesforce. One publish = one period.
+// ---------------------------------------------------------------------------
+
+/** Where a campaign shows up: in both systems, only in Salesforce (no calls in BI), or only in BI. */
+export type CampaignSource = "Salesforce + BI" | "Salesforce only" | "BI only";
+
+/**
+ * ok                 – member in Salesforce with calls in BI
+ * called_not_member  – called the campaign in BI but isn't a Salesforce member
+ * member_no_calls    – Salesforce member with no calls in BI
+ * campaign_not_in_bi – the campaign doesn't appear in BI at all
+ * bi_only            – the campaign only exists in BI
+ */
+export type CampaignCdrStatus = "ok" | "called_not_member" | "member_no_calls" | "campaign_not_in_bi" | "bi_only";
+
+export interface CampaignPerformanceMetadata {
+  reportType: string;
+  cadence: string;
+  periodLabel: string;
+  /** ISO "YYYY-MM-DD" */
+  periodStart?: string;
+  periodEnd?: string;
+}
+
+export interface CampaignSummary {
+  campaign: string;
+  source: CampaignSource;
+  language: string;
+  sfMembers: number;
+  cdrsWithCalls: number;
+  cdrsConverting: number;
+  /** BI totals — omitted (or null) when the campaign has no BI data. */
+  totalCalls?: number | null;
+  uniqueCalls?: number | null;
+  answered?: number | null;
+  qualified?: number | null;
+  ics?: number | null;
+  /** ICs ÷ answered, 0–100. */
+  convAnsweredPct?: number | null;
+}
+
+export interface CampaignCdrRow {
+  campaign: string;
+  cdr: string;
+  team: string;
+  sfMember: boolean;
+  status: CampaignCdrStatus;
+  totalCalls?: number | null;
+  uniqueCalls?: number | null;
+  answered?: number | null;
+  qualified?: number | null;
+  ics?: number | null;
+  followUpLater?: number | null;
+  /** answered ÷ total calls, 0–100 */
+  answeredRatePct?: number | null;
+  /** ICs ÷ answered, 0–100 */
+  convAnsweredPct?: number | null;
+  /** ICs ÷ qualified, 0–100 */
+  convQualifiedPct?: number | null;
+}
+
+export interface CampaignPerformancePayload {
+  metadata: CampaignPerformanceMetadata;
+  campaigns: CampaignSummary[];
+  cdrs: CampaignCdrRow[];
+  notes?: string[];
+}
+
+export interface CampaignPerformanceData extends CampaignPerformancePayload {
+  id: string;
+  createdAt?: string;
+}

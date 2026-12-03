@@ -27,8 +27,9 @@ Each report type still has its own standalone file in `docs/` (linked below) —
 10. [CDR Turnover Report](#10-cdr-turnover-report) — [`docs/CLAUDE_CDR_TURNOVER_PROMPT.md`](CLAUDE_CDR_TURNOVER_PROMPT.md)
 12. [CDR Scorecard](#12-cdr-scorecard) — [`docs/CLAUDE_CDR_SCORECARD_PROMPT.md`](CLAUDE_CDR_SCORECARD_PROMPT.md)
 13. [CDR Attendance](#13-cdr-attendance) — [`docs/CLAUDE_CDR_ATTENDANCE_PROMPT.md`](CLAUDE_CDR_ATTENDANCE_PROMPT.md)
+14. [Campaign Performance](#14-campaign-performance) — [`docs/CLAUDE_CAMPAIGN_PERFORMANCE_PROMPT.md`](CLAUDE_CAMPAIGN_PERFORMANCE_PROMPT.md)
 
-Publishing is the same last step for all twelve: copy the JSON block Claude generates, go to `/admin`, log in, pick the matching report type from **Tipo de reporte**, paste the JSON, click **Publicar reporte**. It appears immediately on that report's dashboard page.
+Publishing is the same last step for all thirteen: copy the JSON block Claude generates, go to `/admin`, log in, pick the matching report type from **Tipo de reporte**, paste the JSON, click **Publicar reporte**. It appears immediately on that report's dashboard page.
 
 ---
 
@@ -1666,9 +1667,7 @@ OUTPUT:
 ROSTER (active CDRs by team, with "days | shift in EST"):
 
 Team Valentina (The Booking Machines):
-  Alan Castellano | Mon - Wed + Fri - Sat | 12:00 PM - 8:30 PM
   Araceli Pinget | Monday - Thursday + | 12:00 PM - 8:30 PM
-  Camila Aput | Monday - Friday | 9:00 AM - 5:30 PM
   Dayana Jaramillo | Monday - Thursday + | 11:00 AM - 7:30 PM
   Diego Brandan | Tuesday - Saturday | 11:00 AM - 7:30 PM
   Florencia Barria | Wednesday - Sunday | 9:00 AM - 5:30 PM
@@ -1713,27 +1712,28 @@ Team Angelo (Titans):
   Juan Pablo Gutierrez | Monday - Thursday + | 9:00 AM - 5:30 PM
   Katharina Thiede | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Ludmila Catalan | Monday - Friday | 9:00 AM - 5:30 PM
-  Martina Nasif | Wednesday - Sunday | 9:00 AM - 5:30 PM
   Melissa Katemo | Friday - Tuesday | 7:00 AM - 3:30 PM
   Melissa Salas | Monday - Thursday + | 12:00 PM - 8:30 PM
   Motunrayo Bamgbose | Monday - Friday | 7:00 AM - 3:30 PM
-  Nicolas Soto | Monday - Friday | 9:00 AM - 5:30 PM
   Victoria Antunes Bueno | Friday - Tuesday | 12:00 PM - 8:30 PM
 
 Team Martin (Academia):
   Anabella Roldan | Monday - Friday | 11:00 AM - 7:30 PM
   Elbert Arcila | Monday - Thursday + | 11:00 AM - 7:30 PM
   Joana Garcia | Wednesday - Sunday | 11:00 AM - 7:30 PM
+  Joaquin Castillo | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Leonardo De Rezende | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Lucia Torralba | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Luhanna Vegh | Monday - Thursday + | 11:00 AM - 7:30 PM
   Magali Rocio | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Maria Clara Lima | Monday - Thursday + | 11:00 AM - 7:30 PM
   Richard Silva | Monday - Thursday + | 11:00 AM - 7:30 PM
+  Sebastian Balao | Wednesday - Sunday | 11:00 AM - 7:30 PM
+  Sebastian Estrello | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Suellen Grabowski | Monday - Thursday + | 12:00 PM - 8:30 PM
 
 NOT STARTED YET (leave these out of "records" until I move them to the ROSTER):
-  Sebastian Estrello, Sebastian Balao, Joaquin Castillo
+  (nobody right now)
 ```
 
 ---
@@ -1755,19 +1755,14 @@ NOT STARTED YET (leave these out of "records" until I move them to the ROSTER):
   },
   "records": [
     {
-      "cdr": "Alan Castellano",
-      "teamLead": "Valentina",
-      "minutes": 59
-    },
-    {
       "cdr": "Araceli Pinget",
       "teamLead": "Valentina",
       "minutes": 57
     },
     {
-      "cdr": "Camila Aput",
+      "cdr": "Dayana Jaramillo",
       "teamLead": "Valentina",
-      "minutes": 0
+      "minutes": 59
     }
   ]
 }
@@ -1780,3 +1775,141 @@ NOT STARTED YET (leave these out of "records" until I move them to the ROSTER):
 - **CDR Attendance:** every CDR with their status in the latest meeting (Present / Left early or late
   / Absent / Excused), minutes, and their overall attendance. Defaults to the ones who missed the latest meeting.
 - The "For María Antonia" section on the landing page links here as question 5.
+
+---
+
+## 14. Campaign Performance
+
+This report answers: **how is each campaign converting, which CDRs convert best in each one, and
+where do Salesforce and BI disagree?** For each period, give Claude two things together with the
+prompt below:
+
+1. The **BI campaigns export** (e.g. `Camps Data <dates>.xlsx`): one row per CDR × campaign with
+   total calls, unique calls, answered, qualified PCs, ICs (ICS code) and FU Later.
+2. The **Salesforce campaign members** of the active campaigns (who is assigned to each campaign).
+
+One period = one JSON = one publish. Publishing the same period again (same `periodStart` and
+`periodEnd`) replaces the earlier one, so a corrected JSON can simply be published again. The
+dashboard keeps every period and lets you pick one.
+
+---
+
+## Instruction to paste into your Claude chat
+
+```
+Convert the attached BI campaigns export and Salesforce campaign members into a Campaign Performance
+JSON. This is a strict data contract — an automated system parses this JSON and will reject it if any
+key is renamed, missing, or restructured.
+
+SCHEMA (use these exact keys, nesting, and types):
+
+{
+  "metadata": {
+    "reportType": "Campaign Performance",
+    "cadence": string,                 // "Ad hoc" | "Weekly" | "Biweekly" | "Monthly"
+    "periodLabel": string,             // "MM/DD – MM/DD" of the call dates
+    "periodStart": string,             // ISO "YYYY-MM-DD", first call date
+    "periodEnd": string                // ISO "YYYY-MM-DD", last call date
+  },
+  "campaigns": [                       // one per campaign, in the order to show them
+    {
+      "campaign": string,              // exact campaign name
+      "source": string,                // "Salesforce + BI" | "Salesforce only" | "BI only"
+      "language": string,              // "English" | "Spanish" | "Portuguese"
+      "sfMembers": number,             // members in Salesforce (0 for "BI only")
+      "cdrsWithCalls": number,         // CDRs with at least one call in BI
+      "cdrsConverting": number,        // CDRs with at least one IC
+      "totalCalls": number,            // BI totals — OMIT these six for "Salesforce only"
+      "uniqueCalls": number,
+      "answered": number,
+      "qualified": number,
+      "ics": number,
+      "convAnsweredPct": number | null // ics ÷ answered × 100, 1 decimal; null when answered = 0
+    }
+  ],
+  "cdrs": [                            // one per CDR × campaign
+    {
+      "campaign": string,              // must match a "campaign" above exactly
+      "cdr": string,                   // the Salesforce spelling of the name
+      "team": string,                  // BI team ("Team 1".."Team 4"); "" when the CDR has no calls
+      "sfMember": boolean,             // member of this campaign in Salesforce
+      "status": string,                // see STATUS
+      "totalCalls": number,            // BI metrics — OMIT all nine when the CDR has no calls
+      "uniqueCalls": number,
+      "answered": number,
+      "qualified": number,
+      "ics": number,
+      "followUpLater": number,
+      "answeredRatePct": number,       // answered ÷ totalCalls × 100, 1 decimal
+      "convAnsweredPct": number | null,  // ics ÷ answered × 100, 1 decimal; null when answered = 0
+      "convQualifiedPct": number | null  // ics ÷ qualified × 100, 1 decimal; null when qualified = 0
+    }
+  ],
+  "notes": [string]                    // OPTIONAL: sources and name matches, one sentence each
+}
+
+STATUS (pick exactly one per row):
+- "ok"                 – Salesforce member of the campaign with calls in BI
+- "called_not_member"  – has calls in BI for a Salesforce campaign but is NOT a member of it
+- "member_no_calls"    – Salesforce member, but no calls in BI for that campaign
+- "campaign_not_in_bi" – the campaign is "Salesforce only" (every member gets this status)
+- "bi_only"            – the campaign is "BI only" (every CDR with calls gets this status)
+
+RULES:
+1. Include every Salesforce member of every campaign AND every CDR with calls in BI.
+2. Match names between BI and Salesforce ignoring accents and capitalization; when BI uses a different
+   name (e.g. "Julieth Jaramillo" = "Dayana Jaramillo"), use the Salesforce spelling and list the
+   match in "notes".
+3. If a CDR shows under two teams in the same campaign in BI, add their numbers together and write
+   both teams in "team" ("Team 1, Team 4").
+4. Campaign totals come from BI's campaign total row (unique/answered without duplicates), not from
+   adding the CDR rows.
+5. Do not compute rankings, low-volume flags or KPIs — the dashboard does that (low volume = under
+   50 calls).
+
+Before you respond, verify:
+[ ] Every "cdrs[].campaign" matches one "campaigns[].campaign" exactly.
+[ ] "Salesforce only" campaigns and CDRs without calls have no metric keys at all.
+[ ] Per campaign, the members with sfMember = true add up to "sfMembers", the rows with calls add up
+    to "cdrsWithCalls", and the rows with ics > 0 add up to "cdrsConverting".
+
+Output ONLY a single fenced JSON code block, then a short list of the name matches you made and any
+CDR you could not match.
+```
+
+---
+
+## Reference schema (first rows only)
+
+```json
+{
+  "metadata": { "reportType": "Campaign Performance", "cadence": "Ad hoc", "periodLabel": "11/15 – 12/02", "periodStart": "2026-11-15", "periodEnd": "2026-12-02" },
+  "campaigns": [
+    { "campaign": "Lead Stage: No Answer | EB2 | ENG", "source": "Salesforce + BI", "language": "English", "sfMembers": 19, "cdrsWithCalls": 17, "cdrsConverting": 7, "totalCalls": 2982, "uniqueCalls": 694, "answered": 209, "qualified": 174, "ics": 72, "convAnsweredPct": 34.4 },
+    { "campaign": "Opportunity Stage: Closed Lost | Other Reason | SPA", "source": "Salesforce only", "language": "Spanish", "sfMembers": 5, "cdrsWithCalls": 0, "cdrsConverting": 0 }
+  ],
+  "cdrs": [
+    { "campaign": "Lead Stage: No Answer | EB2 | ENG", "cdr": "Motunrayo Bamgbose", "team": "Team 1", "sfMember": true, "status": "ok", "totalCalls": 596, "uniqueCalls": 339, "answered": 59, "qualified": 53, "ics": 28, "followUpLater": 5, "answeredRatePct": 9.9, "convAnsweredPct": 47.5, "convQualifiedPct": 52.8 },
+    { "campaign": "Lead Stage: No Answer | EB2 | ENG", "cdr": "Joana Garcia", "team": "", "sfMember": true, "status": "member_no_calls" }
+  ],
+  "notes": ["Names matched between BI and Salesforce: Julieth Jaramillo = Dayana Jaramillo."]
+}
+```
+
+## Publishing it
+
+1. Copy the JSON block Claude generated.
+2. Go to `/admin`, log in.
+3. In **Tipo de reporte**, select **Campaign Performance**.
+4. Paste the JSON and click **Publicar reporte**.
+5. It appears immediately at `/reports/campaign-performance`.
+
+## What the dashboard shows
+
+- **Headline and KPIs:** best conversion among CDRs with enough volume, Salesforce campaigns with BI
+  data, ICs booked, CDRs converting, cases to review and low-volume rows.
+- **Summary by campaign:** source, members, CDRs calling and converting, calls, answered, ICs and conversion.
+- **Conversion by CDR and campaign:** ranking of CDRs with 50+ calls and at least one answered call
+  (grey bars = BI-only campaigns).
+- **Detail by campaign:** every member and every CDR with calls, with all the metrics, one campaign at a time.
+- **To review / Low volume:** Salesforce vs BI mismatches, and CDRs under 50 calls to talk to.

@@ -27,11 +27,6 @@ export const mockAttendanceReports: AttendanceData[] = [
         "minutes": 57
       },
       {
-        "cdr": "Camila Aput",
-        "teamLead": "Valentina",
-        "minutes": 0
-      },
-      {
         "cdr": "Dayana Jaramillo",
         "teamLead": "Valentina",
         "minutes": 59
@@ -351,11 +346,6 @@ export const mockAttendanceReports: AttendanceData[] = [
         "teamLead": "Valentina",
         "minutes": 0,
         "excused": true
-      },
-      {
-        "cdr": "Camila Aput",
-        "teamLead": "Valentina",
-        "minutes": 0
       },
       {
         "cdr": "Dayana Jaramillo",

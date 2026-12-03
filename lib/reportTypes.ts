@@ -3,6 +3,7 @@ import {
   AlertTriangle,
   CalendarCheck,
   CalendarDays,
+  ChartNoAxesColumn,
   ClipboardCheck,
   Gavel,
   LogOut,
@@ -107,6 +108,13 @@ export const reportTypes: ReportTypeMeta[] = [
     name: "CDR Attendance",
     description: "Attendance at the Tuesday and Friday CDR meetings — which team attends the least, meeting by meeting, and which CDRs keep missing.",
     icon: CalendarCheck,
+    status: "live",
+  },
+  {
+    slug: "campaign-performance",
+    name: "Campaign Performance",
+    description: "Calls, answered calls and ICs by campaign and CDR from BI, checked against each campaign's members in Salesforce.",
+    icon: ChartNoAxesColumn,
     status: "live",
   },
 ];
