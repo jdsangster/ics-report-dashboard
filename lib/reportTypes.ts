@@ -117,6 +117,14 @@ export const reportTypes: ReportTypeMeta[] = [
     icon: ChartNoAxesColumn,
     status: "live",
   },
+  {
+    slug: "events-performance",
+    name: "Events Performance",
+    description: "CDR assignments across Calendly events, with each CDR's overall Short Funnel conversion.",
+    icon: CalendarDays,
+    status: "live",
+    publishable: false,
+  },
 ];
 
 export function getReportType(slug: string): ReportTypeMeta | undefined {

@@ -45,6 +45,11 @@ const PRIORITY_ITEMS: PriorityItem[] = [
     slug: "campaign-performance",
     reportName: "Campaign Performance",
   },
+  {
+    question: "Which CDRs are assigned to each event, and how does each one convert?",
+    slug: "events-performance",
+    reportName: "Events Performance",
+  },
 ];
 
 export default function PriorityReports() {
