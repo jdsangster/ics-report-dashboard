@@ -15,7 +15,15 @@ interface PriorityItem {
   note?: string;
 }
 
-const PRIORITY_ITEMS: PriorityItem[] = [
+const MAIRENIS_ITEMS: PriorityItem[] = [
+  {
+    question: "How is each campaign converting, and which CDRs convert best in each one?",
+    slug: "campaign-performance",
+    reportName: "Campaign Performance",
+  },
+];
+
+const MARIA_ANTONIA_ITEMS: PriorityItem[] = [
   { question: "Which team lead has the most missed dispositions?" },
   {
     question: "Which team lead has the most and the fewest complaints?",
@@ -44,14 +52,23 @@ const PRIORITY_ITEMS: PriorityItem[] = [
 
 export default function PriorityReports() {
   return (
+    <>
+      <PrioritySection title="For Mairenis" subtitle="Coordinator · the reports to follow" items={MAIRENIS_ITEMS} />
+      <PrioritySection title="For María Antonia" subtitle="The five questions to check every day" items={MARIA_ANTONIA_ITEMS} />
+    </>
+  );
+}
+
+function PrioritySection({ title, subtitle, items }: { title: string; subtitle: string; items: PriorityItem[] }) {
+  return (
     <section className="mb-10">
       <div className="mb-4 flex items-center gap-2">
         <Star size={16} className="text-gold" />
-        <h2 className="text-lg font-semibold tracking-tight text-foreground">For María Antonia</h2>
-        <span className="text-xs text-muted">The five questions to check every day</span>
+        <h2 className="text-lg font-semibold tracking-tight text-foreground">{title}</h2>
+        <span className="text-xs text-muted">{subtitle}</span>
       </div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {PRIORITY_ITEMS.map((item, i) => {
+        {items.map((item, i) => {
           const live = Boolean(item.slug);
           return (
             <motion.div
