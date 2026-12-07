@@ -32,7 +32,7 @@ SCHEMA (use these exact keys, nesting, and types):
   "cdrs": [
     {
       "cdr": string,                   // full name; see NAMES below
-      "teamLead": string,              // "Angelo" | "Valentina" | "Mairenis" | "Martin"
+      "teamLead": string,              // "Angelo" | "Valentina" | "Nicolas Soto" | "Martin"
       "callsReviewed": number,         // total reviews logged for this CDR (DASHBOARD "Calls reviewed")
       "lastReviewed": string,          // OPTIONAL, ISO date of the latest review; omit if never reviewed
       "daysSinceReview": number,       // OPTIONAL, days between lastReviewed and "asOf"; omit if never reviewed
@@ -50,9 +50,9 @@ SCHEMA (use these exact keys, nesting, and types):
 }
 
 RULES:
-- Include only CDRs listed under a team lead on the DASHBOARD sheet (Valentina, Mairenis, Angelo,
+- Include only CDRs listed under a team lead on the DASHBOARD sheet (Valentina, Nicolas Soto, Angelo,
   Team 4). Skip the "NO TEAM" group (former CDRs).
-- "Team 4" is led by Martin: write "teamLead": "Martin". The other three use their first name.
+- "Team 4" is led by Martin: write "teamLead": "Martin". Team 3 uses the full name "Nicolas Soto".
 - "callsReviewed", "status", "lastReviewed" and "daysSinceReview" come straight from the DASHBOARD
   sheet — do not recalculate them. Convert Excel date serials to ISO dates.
 - NAMES: the DASHBOARD sheet often has only a first name ("Jesus"). Use the full name from the
@@ -92,7 +92,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
       "byLead": [
         { "teamLead": "Angelo", "calls": 2 },
         { "teamLead": "Valentina", "calls": 5 },
-        { "teamLead": "Mairenis", "calls": 7 },
+        { "teamLead": "Nicolas Soto", "calls": 7 },
         { "teamLead": "Martin", "calls": 12 }
       ]
     }

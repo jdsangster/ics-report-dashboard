@@ -11,7 +11,7 @@ interface AttendanceExcusedCardProps {
   meetings: AttendanceData[];
 }
 
-const LEAD_ORDER = ["Angelo", "Valentina", "Mairenis", "Martin"];
+const LEAD_ORDER = ["Angelo", "Valentina", "Nicolas Soto", "Martin"];
 
 export default function AttendanceExcusedCard({ meetings }: AttendanceExcusedCardProps) {
   const blocks = useMemo(

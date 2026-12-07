@@ -33,6 +33,21 @@ import { mergeTurnoverRows, TurnoverRow } from "@/lib/turnoverMerge";
 
 const DEMO_MODE = process.env.NEXT_PUBLIC_DEMO_MODE !== "false";
 
+/** Normalize existing report data so Team 3 is attributed to its current leader everywhere. */
+function normalizeTeam3Leader<T>(value: T): T {
+  if (Array.isArray(value)) return value.map(normalizeTeam3Leader) as T;
+  if (value && typeof value === "object") {
+    return Object.fromEntries(
+      Object.entries(value).map(([key, item]) => [key, normalizeTeam3Leader(item)])
+    ) as T;
+  }
+  if (typeof value === "string") {
+    const normalized = value.replaceAll("Team Mairenis", "Team Nicolas Soto");
+    return (normalized === "For Mairenis" ? normalized : normalized.replaceAll("Mairenis", "Nicolas Soto")) as T;
+  }
+  return value;
+}
+
 function getMockReports(reportType: ReportTypeSlug) {
   if (reportType === "total-calls") return mockTotalCallsReports;
   if (reportType === "weekend-report") return mockWeekendReports;
@@ -56,7 +71,7 @@ export async function GET(req: NextRequest) {
     : "ics";
 
   if (DEMO_MODE) {
-    const reports = getMockReports(reportType);
+    const reports = normalizeTeam3Leader(getMockReports(reportType));
     return NextResponse.json({ source: "mock", count: reports.length, reports });
   }
 
@@ -94,7 +109,7 @@ export async function GET(req: NextRequest) {
         periodLabel: merged.periodLabel,
         mode: "snapshot",
       },
-      events: merged.events,
+      events: normalizeTeam3Leader(merged.events),
     };
     return NextResponse.json({ source: "live", count: 1, reports: [report] });
   }
@@ -126,7 +141,7 @@ export async function GET(req: NextRequest) {
   )[] = (data ?? []).map((row) => ({
     id: row.id,
     createdAt: row.created_at,
-    ...row.data,
+    ...normalizeTeam3Leader(row.data),
   }));
 
   return NextResponse.json({ source: "live", count: reports.length, reports });

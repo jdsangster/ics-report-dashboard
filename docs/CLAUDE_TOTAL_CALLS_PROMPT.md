@@ -136,7 +136,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
     }
   ],
   "topPerformers": [
-    { "rank": 1, "cdr": "Marcio Oliveira", "team": "Team Mairenis", "calls": 834 },
+    { "rank": 1, "cdr": "Marcio Oliveira", "team": "Team Nicolas Soto", "calls": 834 },
     { "rank": 2, "cdr": "Ximena Lopez", "team": "Team Ruth", "calls": 796 }
   ],
   "attentionByTeam": [
@@ -148,7 +148,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
     }
   ],
   "teamRanking": [
-    { "rank": 1, "team": "Team Mairenis", "calls": 6951, "ics": 372 },
+    { "rank": 1, "team": "Team Nicolas Soto", "calls": 6951, "ics": 372 },
     { "rank": 2, "team": "Team Angelo", "calls": 7292, "ics": 461 }
   ],
   "keyTakeaways": {

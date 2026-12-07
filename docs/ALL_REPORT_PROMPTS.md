@@ -151,7 +151,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
     { "cdr": "Lucia Tellez", "team": "Team Angelo", "totalIC": 60, "workedDays": 5, "avgDay": 12.0 }
   ],
   "comparisonTable": [
-    { "cdr": "Marialys Ramirez", "team": "Team Mairenis", "prevAvg": 5.6, "currentAvg": 9.8, "diff": "+4.2", "badge": "🔺" },
+    { "cdr": "Marialys Ramirez", "team": "Team Nicolas Soto", "prevAvg": 5.6, "currentAvg": 9.8, "diff": "+4.2", "badge": "🔺" },
     { "cdr": "Ianis Gavriz", "team": "Team Angelo", "prevAvg": 7.8, "currentAvg": 7.8, "diff": "0.0", "badge": "➖" },
     { "cdr": "Alejandro Portillo", "team": "Team Angelo", "prevAvg": 13.8, "currentAvg": 8.6, "diff": "-5.2", "badge": "🔻" },
     { "cdr": "Diego Brandan", "team": "Team Ruth", "prevAvg": 0, "currentAvg": 6.5, "diff": "New", "badge": "New" }
@@ -159,7 +159,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
   "teamTotals": [
     { "team": "Team Angelo", "total": 493 },
     { "team": "Team Ruth", "total": 393 },
-    { "team": "Team Mairenis", "total": 387 },
+    { "team": "Team Nicolas Soto", "total": 387 },
     { "team": "Team Martin", "total": 12 }
   ],
   "highlights": {
@@ -437,7 +437,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
     }
   ],
   "topPerformers": [
-    { "rank": 1, "cdr": "Marcio Oliveira", "team": "Team Mairenis", "calls": 834 },
+    { "rank": 1, "cdr": "Marcio Oliveira", "team": "Team Nicolas Soto", "calls": 834 },
     { "rank": 2, "cdr": "Ximena Lopez", "team": "Team Ruth", "calls": 796 }
   ],
   "attentionByTeam": [
@@ -449,7 +449,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
     }
   ],
   "teamRanking": [
-    { "rank": 1, "team": "Team Mairenis", "calls": 6951, "ics": 372 },
+    { "rank": 1, "team": "Team Nicolas Soto", "calls": 6951, "ics": 372 },
     { "rank": 2, "team": "Team Angelo", "calls": 7292, "ics": 461 }
   ],
   "keyTakeaways": {
@@ -965,7 +965,7 @@ SCHEMA (use these exact keys, nesting, and types):
   "summary": {
     "totalICs": number,
     "benchmarkPerDay": number,   // e.g. 10
-    "leadingTeam": string        // e.g. "Team Mairenis"
+    "leadingTeam": string        // e.g. "Team Nicolas Soto"
   },
   "teams": [
     {
@@ -1060,7 +1060,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
   "summary": {
     "totalICs": 162,
     "benchmarkPerDay": 10,
-    "leadingTeam": "Team Mairenis"
+    "leadingTeam": "Team Nicolas Soto"
   },
   "teams": [
     {
@@ -1087,7 +1087,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
     }
   ],
   "teamRanking": [
-    { "rank": 1, "team": "Team Mairenis", "ics": 59 },
+    { "rank": 1, "team": "Team Nicolas Soto", "ics": 59 },
     { "rank": 2, "team": "Team Angelo", "ics": 56 }
   ],
   "keyTakeaways": {
@@ -1490,7 +1490,7 @@ SCHEMA (use these exact keys, nesting, and types):
   "cdrs": [
     {
       "cdr": string,                   // full name; see NAMES below
-      "teamLead": string,              // "Angelo" | "Valentina" | "Mairenis" | "Martin"
+      "teamLead": string,              // "Angelo" | "Valentina" | "Nicolas Soto" | "Martin"
       "callsReviewed": number,         // total reviews logged for this CDR (DASHBOARD "Calls reviewed")
       "lastReviewed": string,          // OPTIONAL, ISO date of the latest review; omit if never reviewed
       "daysSinceReview": number,       // OPTIONAL, days between lastReviewed and "asOf"; omit if never reviewed
@@ -1508,7 +1508,7 @@ SCHEMA (use these exact keys, nesting, and types):
 }
 
 RULES:
-- Include only CDRs listed under a team lead on the DASHBOARD sheet (Valentina, Mairenis, Angelo,
+- Include only CDRs listed under a team lead on the DASHBOARD sheet (Valentina, Nicolas Soto, Angelo,
   Team 4). Skip the "NO TEAM" group (former CDRs).
 - "Team 4" is led by Martin: write "teamLead": "Martin". The other three use their first name.
 - "callsReviewed", "status", "lastReviewed" and "daysSinceReview" come straight from the DASHBOARD
@@ -1550,7 +1550,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
       "byLead": [
         { "teamLead": "Angelo", "calls": 2 },
         { "teamLead": "Valentina", "calls": 5 },
-        { "teamLead": "Mairenis", "calls": 7 },
+        { "teamLead": "Nicolas Soto", "calls": 7 },
         { "teamLead": "Martin", "calls": 12 }
       ]
     }
@@ -1620,7 +1620,7 @@ SCHEMA (use these exact keys, nesting, and types):
   "records": [
     {
       "cdr": string,                   // the ROSTER spelling, not the Zoom display name
-      "teamLead": string,              // "Angelo" | "Valentina" | "Mairenis" | "Martin"
+      "teamLead": string,              // "Angelo" | "Valentina" | "Nicolas Soto" | "Martin"
       "minutes": number,               // whole minutes the CDR was in the meeting window; 0 if absent
       "excused": boolean               // OPTIONAL: true ONLY when the CDR was not there AND could not be, see EXCUSED
     }
@@ -1683,7 +1683,7 @@ Team Valentina (The Booking Machines):
   Stefanny Navarro | Monday - Friday | 12:00 PM - 8:30 PM
   Ximena Lopez | Friday - Tuesday | 12:00 PM - 8:30 PM
 
-Team Mairenis (Lightyear):
+Team Nicolas Soto (Lightyear):
   Angel Fuquen | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Ayelen Mannucci | Monday - Thursday + Saturday | 6:00 AM - 2:30 PM
   Emma Donnewald | Tuesday - Saturday | 9:00 AM - 5:30 PM

@@ -120,7 +120,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
     { "cdr": "Lucia Tellez", "team": "Team Angelo", "totalIC": 60, "workedDays": 5, "avgDay": 12.0 }
   ],
   "comparisonTable": [
-    { "cdr": "Marialys Ramirez", "team": "Team Mairenis", "prevAvg": 5.6, "currentAvg": 9.8, "diff": "+4.2", "badge": "🔺" },
+    { "cdr": "Marialys Ramirez", "team": "Team Nicolas Soto", "prevAvg": 5.6, "currentAvg": 9.8, "diff": "+4.2", "badge": "🔺" },
     { "cdr": "Ianis Gavriz", "team": "Team Angelo", "prevAvg": 7.8, "currentAvg": 7.8, "diff": "0.0", "badge": "➖" },
     { "cdr": "Alejandro Portillo", "team": "Team Angelo", "prevAvg": 13.8, "currentAvg": 8.6, "diff": "-5.2", "badge": "🔻" },
     { "cdr": "Diego Brandan", "team": "Team Ruth", "prevAvg": 0, "currentAvg": 6.5, "diff": "New", "badge": "New" }
@@ -128,7 +128,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
   "teamTotals": [
     { "team": "Team Angelo", "total": 493 },
     { "team": "Team Ruth", "total": 393 },
-    { "team": "Team Mairenis", "total": 387 },
+    { "team": "Team Nicolas Soto", "total": 387 },
     { "team": "Team Martin", "total": 12 }
   ],
   "highlights": {

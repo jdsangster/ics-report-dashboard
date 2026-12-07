@@ -61,11 +61,11 @@ export function monthName(key: string): string {
 export const TEAM_LEADS: Record<string, string> = {
   Titans: "Angelo",
   "The Booking Machines": "Valentina",
-  Lightyear: "Nicolas",
+  Lightyear: "Nicolas Soto",
   Academia: "Martin",
 };
 
-/** Former Lightyear lead, retained so historical report rows still resolve to the team. */
+/** Former Lightyear lead alias, retained so older report rows still resolve to the team. */
 export const HISTORICAL_TEAM_BY_LEAD: Record<string, string> = {
   Mairenis: "Lightyear",
 };
@@ -73,7 +73,6 @@ export const HISTORICAL_TEAM_BY_LEAD: Record<string, string> = {
 /** Earlier leads, used for events dated before `until` (exclusive). */
 const PAST_TEAM_LEADS: Record<string, { lead: string; until: string }[]> = {
   "The Booking Machines": [{ lead: "Ruth", until: "2026-08-24" }],
-  Lightyear: [{ lead: "Mairenis", until: "2026-12-07" }],
 };
 
 /** Team lead of `team` on the given ISO date. */

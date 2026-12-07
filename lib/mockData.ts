@@ -20,19 +20,19 @@ export const mockReports: ReportData[] = [
       { cdr: "Lucia Tellez", team: "Team Angelo", totalIC: 60, workedDays: 5, avgDay: 12.0 },
     ],
     comparisonTable: [
-      { cdr: "Marialys Ramirez", team: "Team Mairenis", prevAvg: 5.6, currentAvg: 9.8, diff: "+4.2", badge: "🔺" },
+      { cdr: "Marialys Ramirez", team: "Team Nicolas Soto", prevAvg: 5.6, currentAvg: 9.8, diff: "+4.2", badge: "🔺" },
       { cdr: "Valentina Mateluna", team: "Team Ruth", prevAvg: 6.4, currentAvg: 7.8, diff: "+1.4", badge: "🔺" },
       { cdr: "Ianis Gavriz", team: "Team Angelo", prevAvg: 7.8, currentAvg: 7.8, diff: "0.0", badge: "➖" },
       { cdr: "Lucia Tellez", team: "Team Angelo", prevAvg: 10.6, currentAvg: 12.0, diff: "+1.4", badge: "🔺" },
       { cdr: "Alejandro Portillo", team: "Team Angelo", prevAvg: 13.8, currentAvg: 8.6, diff: "-5.2", badge: "🔻" },
-      { cdr: "Salome Gutierrez", team: "Team Mairenis", prevAvg: 11.0, currentAvg: 5.8, diff: "-5.2", badge: "🔻" },
+      { cdr: "Salome Gutierrez", team: "Team Nicolas Soto", prevAvg: 11.0, currentAvg: 5.8, diff: "-5.2", badge: "🔻" },
       { cdr: "Martin Ovalle", team: "Team Martin", prevAvg: 3.2, currentAvg: 2.4, diff: "-0.8", badge: "🔻" },
       { cdr: "Ruth Delgado", team: "Team Ruth", prevAvg: 9.1, currentAvg: 8.9, diff: "-0.2", badge: "🔻" },
     ],
     teamTotals: [
       { team: "Team Angelo", total: 493 },
       { team: "Team Ruth", total: 393 },
-      { team: "Team Mairenis", total: 387 },
+      { team: "Team Nicolas Soto", total: 387 },
       { team: "Team Martin", total: 12 },
     ],
     highlights: {
@@ -75,14 +75,14 @@ export const mockReports: ReportData[] = [
       { cdr: "Alejandro Portillo", team: "Team Angelo", prevAvg: 9.9, currentAvg: 13.8, diff: "+3.9", badge: "🔺" },
       { cdr: "Lucia Tellez", team: "Team Angelo", prevAvg: 9.0, currentAvg: 10.6, diff: "+1.6", badge: "🔺" },
       { cdr: "Ianis Gavriz", team: "Team Angelo", prevAvg: 7.5, currentAvg: 7.8, diff: "+0.3", badge: "🔺" },
-      { cdr: "Salome Gutierrez", team: "Team Mairenis", prevAvg: 10.2, currentAvg: 11.0, diff: "+0.8", badge: "🔺" },
-      { cdr: "Marialys Ramirez", team: "Team Mairenis", prevAvg: 6.0, currentAvg: 5.6, diff: "-0.4", badge: "🔻" },
+      { cdr: "Salome Gutierrez", team: "Team Nicolas Soto", prevAvg: 10.2, currentAvg: 11.0, diff: "+0.8", badge: "🔺" },
+      { cdr: "Marialys Ramirez", team: "Team Nicolas Soto", prevAvg: 6.0, currentAvg: 5.6, diff: "-0.4", badge: "🔻" },
       { cdr: "Valentina Mateluna", team: "Team Ruth", prevAvg: 6.9, currentAvg: 6.4, diff: "-0.5", badge: "🔻" },
       { cdr: "Ruth Delgado", team: "Team Ruth", prevAvg: 9.1, currentAvg: 9.1, diff: "0.0", badge: "➖" },
     ],
     teamTotals: [
       { team: "Team Angelo", total: 561 },
-      { team: "Team Mairenis", total: 448 },
+      { team: "Team Nicolas Soto", total: 448 },
       { team: "Team Ruth", total: 402 },
       { team: "Team Martin", total: 132 },
     ],
@@ -118,15 +118,15 @@ export const mockReports: ReportData[] = [
     ],
     comparisonTable: [
       { cdr: "Alejandro Portillo", team: "Team Angelo", prevAvg: 8.4, currentAvg: 10.0, diff: "+1.6", badge: "🔺" },
-      { cdr: "Salome Gutierrez", team: "Team Mairenis", prevAvg: 8.9, currentAvg: 10.2, diff: "+1.3", badge: "🔺" },
+      { cdr: "Salome Gutierrez", team: "Team Nicolas Soto", prevAvg: 8.9, currentAvg: 10.2, diff: "+1.3", badge: "🔺" },
       { cdr: "Lucia Tellez", team: "Team Angelo", prevAvg: 8.5, currentAvg: 9.0, diff: "+0.5", badge: "🔺" },
       { cdr: "Ianis Gavriz", team: "Team Angelo", prevAvg: 7.2, currentAvg: 7.5, diff: "+0.3", badge: "🔺" },
-      { cdr: "Marialys Ramirez", team: "Team Mairenis", prevAvg: 6.3, currentAvg: 6.0, diff: "-0.3", badge: "🔻" },
+      { cdr: "Marialys Ramirez", team: "Team Nicolas Soto", prevAvg: 6.3, currentAvg: 6.0, diff: "-0.3", badge: "🔻" },
     ],
     teamTotals: [
       { team: "Team Angelo", total: 520 },
       { team: "Team Ruth", total: 410 },
-      { team: "Team Mairenis", total: 400 },
+      { team: "Team Nicolas Soto", total: 400 },
       { team: "Team Martin", total: 159 },
     ],
     highlights: {
@@ -162,7 +162,7 @@ export const mockReports: ReportData[] = [
     comparisonTable: [
       { cdr: "Alejandro Portillo", team: "Team Angelo", prevAvg: 9.6, currentAvg: 15.0, diff: "+5.4", badge: "🔺" },
       { cdr: "Lucia Tellez", team: "Team Angelo", prevAvg: 10.8, currentAvg: 11.5, diff: "+0.7", badge: "🔺" },
-      { cdr: "Marialys Ramirez", team: "Team Mairenis", prevAvg: 9.4, currentAvg: 9.4, diff: "0.0", badge: "➖" },
+      { cdr: "Marialys Ramirez", team: "Team Nicolas Soto", prevAvg: 9.4, currentAvg: 9.4, diff: "0.0", badge: "➖" },
       { cdr: "Ianis Gavriz", team: "Team Angelo", prevAvg: 8.1, currentAvg: 7.2, diff: "-0.9", badge: "🔻" },
       { cdr: "Ruth Delgado", team: "Team Ruth", prevAvg: 9.0, currentAvg: 8.4, diff: "-0.6", badge: "🔻" },
       { cdr: "Diego Fuentes", team: "Team Ruth", prevAvg: 0, currentAvg: 6.1, diff: "New", badge: "New" },
@@ -170,7 +170,7 @@ export const mockReports: ReportData[] = [
     teamTotals: [
       { team: "Team Angelo", total: 89 },
       { team: "Team Ruth", total: 71 },
-      { team: "Team Mairenis", total: 42 },
+      { team: "Team Nicolas Soto", total: 42 },
       { team: "Team Martin", total: 12 },
     ],
     highlights: {
@@ -201,10 +201,10 @@ export const mockReports: ReportData[] = [
       status: "decline",
     },
     outstandingPerformers: [
-      { cdr: "Marialys Ramirez", team: "Team Mairenis", totalIC: 21, workedDays: 2, avgDay: 10.5 },
+      { cdr: "Marialys Ramirez", team: "Team Nicolas Soto", totalIC: 21, workedDays: 2, avgDay: 10.5 },
     ],
     comparisonTable: [
-      { cdr: "Marialys Ramirez", team: "Team Mairenis", prevAvg: 7.2, currentAvg: 10.5, diff: "+3.3", badge: "🔺" },
+      { cdr: "Marialys Ramirez", team: "Team Nicolas Soto", prevAvg: 7.2, currentAvg: 10.5, diff: "+3.3", badge: "🔺" },
       { cdr: "Ruth Delgado", team: "Team Ruth", prevAvg: 8.0, currentAvg: 8.4, diff: "+0.4", badge: "🔺" },
       { cdr: "Lucia Tellez", team: "Team Angelo", prevAvg: 9.5, currentAvg: 9.5, diff: "0.0", badge: "➖" },
       { cdr: "Ianis Gavriz", team: "Team Angelo", prevAvg: 8.4, currentAvg: 6.1, diff: "-2.3", badge: "🔻" },
@@ -212,7 +212,7 @@ export const mockReports: ReportData[] = [
     ],
     teamTotals: [
       { team: "Team Angelo", total: 148 },
-      { team: "Team Mairenis", total: 101 },
+      { team: "Team Nicolas Soto", total: 101 },
       { team: "Team Ruth", total: 84 },
       { team: "Team Martin", total: 23 },
     ],

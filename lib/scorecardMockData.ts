@@ -131,7 +131,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Katheryn Parada",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 6,
         status: "Outdated",
         lastReviewed: "2026-09-17",
@@ -139,7 +139,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Fernanda Fernandez",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 8,
         status: "Up to date",
         lastReviewed: "2026-11-04",
@@ -147,13 +147,13 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Loraine Castillo",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 0,
         status: "Not reviewed"
       },
       {
         cdr: "Luis",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 5,
         status: "Outdated",
         lastReviewed: "2026-09-14",
@@ -161,7 +161,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Laura Bracalenti",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 3,
         status: "Outdated",
         lastReviewed: "2026-09-17",
@@ -169,7 +169,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Marcio Oliveira",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 3,
         status: "Outdated",
         lastReviewed: "2026-08-19",
@@ -177,7 +177,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Maria",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 37,
         status: "Outdated",
         lastReviewed: "2026-03-30",
@@ -185,7 +185,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Mariana Ricaurte",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 6,
         status: "Up to date",
         lastReviewed: "2026-11-04",
@@ -193,7 +193,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Monica Solon",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 9,
         status: "Outdated",
         lastReviewed: "2026-09-28",
@@ -201,7 +201,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Paula Brunati",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 2,
         status: "Outdated",
         lastReviewed: "2026-09-28",
@@ -209,7 +209,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Tomas Vega",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 4,
         status: "Outdated",
         lastReviewed: "2026-08-26",
@@ -217,7 +217,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Stefania Ramundo",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 4,
         status: "Up to date",
         lastReviewed: "2026-10-28",
@@ -225,7 +225,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Stephania Arcila Puerto",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 29,
         status: "Outdated",
         lastReviewed: "2026-09-17",
@@ -233,7 +233,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Valentina Franco",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 3,
         status: "Outdated",
         lastReviewed: "2026-08-11",
@@ -241,7 +241,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "George Tzaferis",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 2,
         status: "Outdated",
         lastReviewed: "2026-09-14",
@@ -249,7 +249,7 @@ export const mockScorecardReports: ScorecardData[] = [
       },
       {
         cdr: "Ayelén",
-        teamLead: "Mairenis",
+        teamLead: "Nicolas Soto",
         callsReviewed: 16,
         status: "Up to date",
         lastReviewed: "2026-11-04",
@@ -509,7 +509,7 @@ export const mockScorecardReports: ScorecardData[] = [
             calls: 7
           },
           {
-            teamLead: "Mairenis",
+            teamLead: "Nicolas Soto",
             calls: 2
           },
           {
@@ -530,7 +530,7 @@ export const mockScorecardReports: ScorecardData[] = [
             calls: 7
           },
           {
-            teamLead: "Mairenis",
+            teamLead: "Nicolas Soto",
             calls: 2
           },
           {
@@ -551,7 +551,7 @@ export const mockScorecardReports: ScorecardData[] = [
             calls: 8
           },
           {
-            teamLead: "Mairenis",
+            teamLead: "Nicolas Soto",
             calls: 0
           },
           {
@@ -572,7 +572,7 @@ export const mockScorecardReports: ScorecardData[] = [
             calls: 4
           },
           {
-            teamLead: "Mairenis",
+            teamLead: "Nicolas Soto",
             calls: 0
           },
           {
@@ -593,7 +593,7 @@ export const mockScorecardReports: ScorecardData[] = [
             calls: 2
           },
           {
-            teamLead: "Mairenis",
+            teamLead: "Nicolas Soto",
             calls: 0
           },
           {
@@ -614,7 +614,7 @@ export const mockScorecardReports: ScorecardData[] = [
             calls: 4
           },
           {
-            teamLead: "Mairenis",
+            teamLead: "Nicolas Soto",
             calls: 2
           },
           {
@@ -635,7 +635,7 @@ export const mockScorecardReports: ScorecardData[] = [
             calls: 5
           },
           {
-            teamLead: "Mairenis",
+            teamLead: "Nicolas Soto",
             calls: 7
           },
           {
@@ -656,7 +656,7 @@ export const mockScorecardReports: ScorecardData[] = [
             calls: 0
           },
           {
-            teamLead: "Mairenis",
+            teamLead: "Nicolas Soto",
             calls: 0
           },
           {

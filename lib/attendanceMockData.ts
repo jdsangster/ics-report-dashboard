@@ -101,85 +101,85 @@ export const mockAttendanceReports: AttendanceData[] = [
       },
       {
         "cdr": "Angel Fuquen",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 0,
         "excused": true
       },
       {
         "cdr": "Ayelen Mannucci",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Emma Donnewald",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 52
       },
       {
         "cdr": "Fernanda Fernandez",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Joao Miguel Campos",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Josefina Rubino",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Juan Milano",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 0,
         "excused": true
       },
       {
         "cdr": "Lihue Alvarez",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Malena Sosa",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 0,
         "excused": true
       },
       {
         "cdr": "Marcelo Gerbeaut",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Maria Camba",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Maria Josefina Boldrer",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Milagros Cudeiro",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Oriana Tuttobene",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Stefania Ramundo",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 59
       },
       {
         "cdr": "Valentin Cruz",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 0,
         "excused": true
       },
@@ -420,83 +420,83 @@ export const mockAttendanceReports: AttendanceData[] = [
       },
       {
         "cdr": "Angel Fuquen",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Ayelen Mannucci",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 0,
         "excused": true
       },
       {
         "cdr": "Emma Donnewald",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 0
       },
       {
         "cdr": "Fernanda Fernandez",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Joao Miguel Campos",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Josefina Rubino",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Juan Milano",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 34
       },
       {
         "cdr": "Lihue Alvarez",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 41
       },
       {
         "cdr": "Malena Sosa",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Marcelo Gerbeaut",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Maria Camba",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Maria Josefina Boldrer",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 41
       },
       {
         "cdr": "Milagros Cudeiro",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 40
       },
       {
         "cdr": "Oriana Tuttobene",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Stefania Ramundo",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {
         "cdr": "Valentin Cruz",
-        "teamLead": "Mairenis",
+        "teamLead": "Nicolas Soto",
         "minutes": 42
       },
       {

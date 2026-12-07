@@ -25,7 +25,7 @@ SCHEMA (use these exact keys, nesting, and types):
   "summary": {
     "totalICs": number,
     "benchmarkPerDay": number,   // e.g. 10
-    "leadingTeam": string        // e.g. "Team Mairenis"
+    "leadingTeam": string        // e.g. "Team Nicolas Soto"
   },
   "teams": [
     {
@@ -122,7 +122,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
   "summary": {
     "totalICs": 162,
     "benchmarkPerDay": 10,
-    "leadingTeam": "Team Mairenis"
+    "leadingTeam": "Team Nicolas Soto"
   },
   "teams": [
     {
@@ -149,7 +149,7 @@ Output ONLY a single fenced JSON code block. No explanation before or after it.
     }
   ],
   "teamRanking": [
-    { "rank": 1, "team": "Team Mairenis", "ics": 59 },
+    { "rank": 1, "team": "Team Nicolas Soto", "ics": 59 },
     { "rank": 2, "team": "Team Angelo", "ics": 56 }
   ],
   "keyTakeaways": {

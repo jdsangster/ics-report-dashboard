@@ -12,7 +12,7 @@ export const mockWeekendReports: WeekendData[] = [
     summary: {
       totalICs: 162,
       benchmarkPerDay: 10,
-      leadingTeam: "Team Mairenis",
+      leadingTeam: "Team Nicolas Soto",
     },
     teams: [
       {
@@ -40,7 +40,7 @@ export const mockWeekendReports: WeekendData[] = [
           "With Sofia Lopez no longer on the roster, Team Ruth's weekend total drops to 38. No contributor cleared the daily benchmark on either individual day.",
       },
       {
-        team: "Team Mairenis",
+        team: "Team Nicolas Soto",
         totalICs: 59,
         highlights: [
           { cdr: "Fernanda Fernandez", ics: 14 },
@@ -49,7 +49,7 @@ export const mockWeekendReports: WeekendData[] = [
           { cdr: "Stefania Ramundo", ics: 6 },
         ],
         analysis:
-          "Team Mairenis led the operation this weekend. Valentina Franco was the only contributor to clear the daily benchmark, doing so on Saturday.",
+          "Team Nicolas Soto led the operation this weekend. Valentina Franco was the only contributor to clear the daily benchmark, doing so on Saturday.",
       },
       {
         team: "Team Martin",
@@ -65,10 +65,10 @@ export const mockWeekendReports: WeekendData[] = [
     topPerformers: [
       { rank: 1, cdr: "Juan Pablo Gutierrez", team: "Team Angelo", ics: 15 },
       { rank: 2, cdr: "Martina Nasif", team: "Team Angelo", ics: 14 },
-      { rank: 3, cdr: "Fernanda Fernandez", team: "Team Mairenis", ics: 14 },
-      { rank: 4, cdr: "Mariana Ricaurte", team: "Team Mairenis", ics: 14 },
+      { rank: 3, cdr: "Fernanda Fernandez", team: "Team Nicolas Soto", ics: 14 },
+      { rank: 4, cdr: "Mariana Ricaurte", team: "Team Nicolas Soto", ics: 14 },
       { rank: 5, cdr: "Ximena Lopez", team: "Team Ruth", ics: 11 },
-      { rank: 6, cdr: "Valentina Franco", team: "Team Mairenis", ics: 11 },
+      { rank: 6, cdr: "Valentina Franco", team: "Team Nicolas Soto", ics: 11 },
     ],
     attentionByTeam: [
       {
@@ -95,7 +95,7 @@ export const mockWeekendReports: WeekendData[] = [
         ],
       },
       {
-        team: "Team Mairenis",
+        team: "Team Nicolas Soto",
         contributors: [
           { cdr: "Fernanda Fernandez", days: [{ date: "15/08", ics: 7 }, { date: "16/08", ics: 7 }] },
           { cdr: "Katheryn Parada", days: [{ date: "15/08", ics: 3 }, { date: "16/08", ics: null }] },
@@ -115,7 +115,7 @@ export const mockWeekendReports: WeekendData[] = [
       },
     ],
     teamRanking: [
-      { rank: 1, team: "Team Mairenis", ics: 59 },
+      { rank: 1, team: "Team Nicolas Soto", ics: 59 },
       { rank: 2, team: "Team Angelo", ics: 56 },
       { rank: 3, team: "Team Ruth", ics: 38 },
       { rank: 4, team: "Team Martin", ics: 9 },
@@ -123,7 +123,7 @@ export const mockWeekendReports: WeekendData[] = [
     keyTakeaways: {
       positiveTrends: [
         "The active operation generated 162 ICs during the weekend.",
-        "Team Mairenis narrowly led the operation, ahead of a reshaped Team Angelo.",
+        "Team Nicolas Soto narrowly led the operation, ahead of a reshaped Team Angelo.",
         "Juan Pablo Gutierrez was the only contributor to clear the daily benchmark outright (15 on Saturday).",
         "Rodrigo Cohen contributed on his first tracked weekend with the company.",
       ],
@@ -139,7 +139,7 @@ export const mockWeekendReports: WeekendData[] = [
       ],
     },
     executiveSummary:
-      "Under the updated team roster, the weekend of August 15–16 closed with 162 active ICs. Team Mairenis led narrowly (59) over a reshaped Team Angelo (56, now including Iara Berdayes, Ludmila Catalan, and Melissa Katemo), followed by Team Ruth (38) and Team Martin (9, including Rodrigo Cohen's first tracked activity).\n\nTeam Martin's coverage remains a significant concern — with 14 of its 16 current members showing no recorded activity, largely because most just joined. Worth confirming onboarding timelines for that group heading into next week.",
+      "Under the updated team roster, the weekend of August 15–16 closed with 162 active ICs. Team Nicolas Soto led narrowly (59) over a reshaped Team Angelo (56, now including Iara Berdayes, Ludmila Catalan, and Melissa Katemo), followed by Team Ruth (38) and Team Martin (9, including Rodrigo Cohen's first tracked activity).\n\nTeam Martin's coverage remains a significant concern — with 14 of its 16 current members showing no recorded activity, largely because most just joined. Worth confirming onboarding timelines for that group heading into next week.",
   },
 ];
 

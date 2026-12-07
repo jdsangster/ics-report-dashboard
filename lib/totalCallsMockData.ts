@@ -51,7 +51,7 @@ export const mockTotalCallsReports: TotalCallsData[] = [
           "Ximena Lopez led the entire operation in raw call volume. Alan Castellano delivered the team's strongest conversion performance (48 ICs).",
       },
       {
-        team: "Team Mairenis",
+        team: "Team Nicolas Soto",
         totalCalls: 6951,
         totalICs: 372,
         highlights: [
@@ -62,7 +62,7 @@ export const mockTotalCallsReports: TotalCallsData[] = [
           { cdr: "Loraine Castillo", calls: 562, ics: 17 },
         ],
         analysis:
-          "Team Mairenis finished as the highest-volume team of the week. Marcio Oliveira led the entire operation with 834 calls. Stephania Arcila Puerto shows no activity this week — worth checking on her status.",
+          "Team Nicolas Soto finished as the highest-volume team of the week. Marcio Oliveira led the entire operation with 834 calls. Stephania Arcila Puerto shows no activity this week — worth checking on her status.",
       },
       {
         team: "Team Martin",
@@ -78,14 +78,14 @@ export const mockTotalCallsReports: TotalCallsData[] = [
       },
     ],
     topPerformers: [
-      { rank: 1, cdr: "Marcio Oliveira", team: "Team Mairenis", calls: 834 },
+      { rank: 1, cdr: "Marcio Oliveira", team: "Team Nicolas Soto", calls: 834 },
       { rank: 2, cdr: "Ximena Lopez", team: "Team Ruth", calls: 796 },
       { rank: 3, cdr: "Iara Berdayes", team: "Team Angelo", calls: 658 },
       { rank: 4, cdr: "Nicolas Soto", team: "Team Angelo", calls: 644 },
       { rank: 5, cdr: "Alan Castellano", team: "Team Ruth", calls: 639 },
-      { rank: 6, cdr: "Marialys Ramirez", team: "Team Mairenis", calls: 637 },
-      { rank: 7, cdr: "Fernanda Fernandez", team: "Team Mairenis", calls: 635 },
-      { rank: 8, cdr: "Stefania Ramundo", team: "Team Mairenis", calls: 594 },
+      { rank: 6, cdr: "Marialys Ramirez", team: "Team Nicolas Soto", calls: 637 },
+      { rank: 7, cdr: "Fernanda Fernandez", team: "Team Nicolas Soto", calls: 635 },
+      { rank: 8, cdr: "Stefania Ramundo", team: "Team Nicolas Soto", calls: 594 },
       { rank: 9, cdr: "Ianis Gavriz", team: "Team Angelo", calls: 588 },
       { rank: 10, cdr: "Valentina Mantegazza", team: "Team Ruth", calls: 587 },
     ],
@@ -120,7 +120,7 @@ export const mockTotalCallsReports: TotalCallsData[] = [
         ],
       },
       {
-        team: "Team Mairenis",
+        team: "Team Nicolas Soto",
         contributors: [
           { cdr: "Fernanda Fernandez", belowTargetDays: [{ date: "13/08", calls: 1 }] },
           { cdr: "Laura Bracalenti", belowTargetDays: [{ date: "10/08", calls: 79 }, { date: "11/08", calls: 79 }, { date: "12/08", calls: 78 }, { date: "13/08", calls: 91 }] },
@@ -145,7 +145,7 @@ export const mockTotalCallsReports: TotalCallsData[] = [
       },
     ],
     teamRanking: [
-      { rank: 1, team: "Team Mairenis", calls: 6951, ics: 372 },
+      { rank: 1, team: "Team Nicolas Soto", calls: 6951, ics: 372 },
       { rank: 2, team: "Team Angelo", calls: 7292, ics: 461 },
       { rank: 3, team: "Team Ruth", calls: 6810, ics: 426 },
       { rank: 4, team: "Team Martin", calls: 1016, ics: 14 },
@@ -160,7 +160,7 @@ export const mockTotalCallsReports: TotalCallsData[] = [
       opportunities: [
         "Team Martin's coverage remains thin, with 8 of 16 members showing zero activity this week.",
         "Five contributors (Lucia Tellez, Lionel Katemo, Salome Gutierrez, Martin Caneva, Joaquin Zarate) transitioned out mid-week, removing 1,375 combined calls from the active total.",
-        "Stephania Arcila Puerto (Team Mairenis) shows no recorded activity this week.",
+        "Stephania Arcila Puerto (Team Nicolas Soto) shows no recorded activity this week.",
       ],
       mainAttentionPoints: [
         "Jesus Castillo had a sharp mid-week drop (2 calls on 12/08) after a strong start.",
@@ -169,7 +169,7 @@ export const mockTotalCallsReports: TotalCallsData[] = [
       ],
     },
     executiveSummary:
-      "The operation generated 24,074 calls for the week of August 10–16, with an adjusted active total of 22,069 calls after excluding five contributors who transitioned out mid-week. Team Angelo led in call volume (7,292) and IC production (461), narrowly ahead of Team Mairenis (6,951 calls) and Team Ruth (6,810 calls); Team Martin remained smallest at 1,016 calls, with half its roster still inactive.\n\nAt the individual level, Marcio Oliveira led the operation with 834 calls, followed by Ximena Lopez (796) and Iara Berdayes (658, in her first week counted under Team Angelo). Abril Rochas and Sofia Lopez both had strong weeks despite not appearing on the current roster — worth confirming whether their transition took effect at the end of this period.",
+      "The operation generated 24,074 calls for the week of August 10–16, with an adjusted active total of 22,069 calls after excluding five contributors who transitioned out mid-week. Team Angelo led in call volume (7,292) and IC production (461), narrowly ahead of Team Nicolas Soto (6,951 calls) and Team Ruth (6,810 calls); Team Martin remained smallest at 1,016 calls, with half its roster still inactive.\n\nAt the individual level, Marcio Oliveira led the operation with 834 calls, followed by Ximena Lopez (796) and Iara Berdayes (658, in her first week counted under Team Angelo). Abril Rochas and Sofia Lopez both had strong weeks despite not appearing on the current roster — worth confirming whether their transition took effect at the end of this period.",
   },
 ];
 

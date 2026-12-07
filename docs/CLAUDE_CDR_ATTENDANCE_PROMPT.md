@@ -15,9 +15,8 @@ promoted, leaves, or joins (the team-distribution list is the source; the `Distr
 Scorecard workbook also keeps people who already left, so don't copy it blindly). A stale roster makes a team look
 like it attends less than it really does.
 
-**Team 3 leadership:** Nicolas Soto is the Team 3 (Lightyear) leader effective 2026-12-07. Use
-`teamLead: "Nicolas"` for meetings on or after that date. Keep `Mairenis` for earlier meetings so
-historical attendance stays attributed to the leader at the time.
+**Team 3 leadership:** All reports, including historical reports, must identify the Team 3 (Lightyear)
+leader as **Nicolas Soto**. Use `teamLead: "Nicolas Soto"` for every meeting.
 
 ---
 
@@ -45,7 +44,7 @@ SCHEMA (use these exact keys, nesting, and types):
   "records": [
     {
       "cdr": string,                   // the ROSTER spelling, not the Zoom display name
-      "teamLead": string,              // "Angelo" | "Valentina" | "Mairenis" | "Martin"
+      "teamLead": string,              // "Angelo" | "Valentina" | "Nicolas Soto" | "Martin"
       "minutes": number,               // whole minutes the CDR was in the meeting window; 0 if absent
       "excused": boolean               // OPTIONAL: true ONLY when the CDR was not there AND could not be, see EXCUSED
     }
@@ -108,7 +107,7 @@ Team Valentina (The Booking Machines):
   Stefanny Navarro | Monday - Friday | 12:00 PM - 8:30 PM
   Ximena Lopez | Friday - Tuesday | 12:00 PM - 8:30 PM
 
-Team Nicolas (Lightyear):
+Team Nicolas Soto (Lightyear):
   Angel Fuquen | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Ayelen Mannucci | Monday - Thursday + Saturday | 6:00 AM - 2:30 PM
   Emma Donnewald | Tuesday - Saturday | 9:00 AM - 5:30 PM

@@ -186,7 +186,7 @@ This is both the `/admin` publish payload and the shape stored in Supabase's `re
     { "cdr": "Lucia Tellez", "team": "Team Angelo", "totalIC": 60, "workedDays": 5, "avgDay": 12.0 }
   ],
   "comparisonTable": [
-    { "cdr": "Marialys Ramirez", "team": "Team Mairenis", "prevAvg": 5.6, "currentAvg": 9.8, "diff": "+4.2", "badge": "🔺" }
+    { "cdr": "Marialys Ramirez", "team": "Team Nicolas Soto", "prevAvg": 5.6, "currentAvg": 9.8, "diff": "+4.2", "badge": "🔺" }
   ],
   "teamTotals": [
     { "team": "Team Angelo", "total": 493 },
