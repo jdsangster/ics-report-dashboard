@@ -593,7 +593,7 @@ export interface ScorecardMetadata {
 
 export interface ScorecardCdr {
   cdr: string;
-  /** Team lead's first name: Angelo | Valentina | Mairenis | Martin. */
+  /** Current team lead's first name; historical reports may retain a former lead. */
   teamLead: string;
   /** Total call reviews logged for this CDR. */
   callsReviewed: number;
@@ -648,7 +648,7 @@ export interface AttendanceMeeting {
 
 export interface AttendanceRecord {
   cdr: string;
-  /** Team lead's first name: Angelo | Valentina | Mairenis | Martin. */
+  /** Current team lead's first name; historical reports may retain a former lead. */
   teamLead: string;
   /** Minutes the CDR was in the meeting between start and end (0 when absent). */
   minutes: number;

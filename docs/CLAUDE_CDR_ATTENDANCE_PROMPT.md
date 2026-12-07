@@ -15,6 +15,10 @@ promoted, leaves, or joins (the team-distribution list is the source; the `Distr
 Scorecard workbook also keeps people who already left, so don't copy it blindly). A stale roster makes a team look
 like it attends less than it really does.
 
+**Team 3 leadership:** Nicolas Soto is the Team 3 (Lightyear) leader effective 2026-12-07. Use
+`teamLead: "Nicolas"` for meetings on or after that date. Keep `Mairenis` for earlier meetings so
+historical attendance stays attributed to the leader at the time.
+
 ---
 
 ## Instruction to paste into your Claude chat
@@ -104,7 +108,7 @@ Team Valentina (The Booking Machines):
   Stefanny Navarro | Monday - Friday | 12:00 PM - 8:30 PM
   Ximena Lopez | Friday - Tuesday | 12:00 PM - 8:30 PM
 
-Team Mairenis (Lightyear):
+Team Nicolas (Lightyear):
   Angel Fuquen | Wednesday - Sunday | 11:00 AM - 7:30 PM
   Ayelen Mannucci | Monday - Thursday + Saturday | 6:00 AM - 2:30 PM
   Emma Donnewald | Tuesday - Saturday | 9:00 AM - 5:30 PM

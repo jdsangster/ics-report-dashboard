@@ -1,5 +1,5 @@
 import { ScorecardCdr, ScorecardWeek } from "./types";
-import { TEAM_LEADS } from "./turnoverUtils";
+import { HISTORICAL_TEAM_BY_LEAD, TEAM_LEADS } from "./turnoverUtils";
 
 export interface LeadStats {
   lead: string;
@@ -22,6 +22,7 @@ export interface LeadStats {
 const TEAM_BY_LEAD: Record<string, string> = Object.fromEntries(
   Object.entries(TEAM_LEADS).map(([team, lead]) => [lead, team])
 );
+Object.assign(TEAM_BY_LEAD, HISTORICAL_TEAM_BY_LEAD);
 
 export function teamOfLead(lead: string): string | undefined {
   return TEAM_BY_LEAD[lead];
